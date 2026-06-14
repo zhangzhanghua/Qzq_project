@@ -1,0 +1,37 @@
+# Web框架
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+python-multipart==0.0.6
+
+# 数据库
+sqlalchemy==2.0.36
+aiosqlite==0.20.0
+alembic==1.14.0
+psycopg2-binary==2.9.9
+asyncpg==0.30.0
+
+# 缓存
+redis==5.0.1
+
+# 任务队列
+celery==5.3.6
+redis==5.0.1
+
+# 定时任务
+apscheduler==3.10.4
+
+# JWT认证
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+bcrypt==4.0.1
+
+# 数据验证
+pydantic==2.10.0
+pydantic-settings==2.7.0
+
+# 文件处理
+python-multipart==0.0.6
+
+# 工具库
+python-dotenv==1.0.0
+httpx==0.25.2
